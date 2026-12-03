@@ -1,0 +1,13 @@
+[appearance]
+border_width = 1
+outer_border_width = 0
+corner_radius = 1
+
+[appearance.shadow]
+enabled = true
+offset_x = 2
+offset_y = 2
+softness = 10
+
+[appearance.blur]
+radius = 1

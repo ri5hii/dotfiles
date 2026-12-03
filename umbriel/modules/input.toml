@@ -1,0 +1,14 @@
+[input.keyboard]
+layout = "us"
+
+[input.touchpad]
+natural_scroll = false
+
+[input.mouse]
+sensitivity = 0.0
+
+[input.focus]
+follows_mouse = "always"
+
+[input.cursor]
+size = 24

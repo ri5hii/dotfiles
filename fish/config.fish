@@ -2,6 +2,9 @@
 if status is-interactive
     # Prompt
     starship init fish | source
+    if not functions --query __zoxide_cd_internal
+        functions --copy cd __zoxide_cd_internal
+    end
     zoxide init fish | source
     fzf --fish | source
 end
@@ -78,3 +81,4 @@ end
 function cheatsheet
     cat /home/root-0/.config/fish/config.fish
 end
+export PATH="$HOME/.config/emacs/bin:$PATH"

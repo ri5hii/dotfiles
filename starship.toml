@@ -128,3 +128,4 @@ disabled = false
 format = " [$symbol$status]($style)"
 symbol = "✖"
 style = "bold red"
+

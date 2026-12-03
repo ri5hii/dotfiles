@@ -1,4 +1,8 @@
 *
+!noctalia/
+!noctalia/**
+!umbriel/
+!umbriel/**
 !fish/
 !fish/**
 !ghostty/
@@ -18,6 +22,7 @@
 !rmpc/**
 !mpd/
 !mpd/**
+
 !createLink.sh
 
 !.gitattributes

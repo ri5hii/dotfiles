@@ -1,0 +1,13 @@
+[[scratchpad]]
+name = "main"
+
+[[scratchpad]]
+name = "video-bridge"
+
+[[window_rule]]
+match.app_id = "^xwaylandvideobridge$"
+default_scratchpad = "video-bridge"
+
+[[window_rule]]
+match.app_id = "^helium$"
+allow_shortcuts_inhibit = false

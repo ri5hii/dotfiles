@@ -1,0 +1,15 @@
+[include]
+files = [
+  "modules/general.toml",
+  "modules/env.toml",
+  "modules/monitors.toml",
+  "modules/appearance.toml",
+  "modules/input.toml",
+  "modules/layout.toml",
+  "modules/keybinds.toml",
+  "modules/rules.toml",
+  "modules/autostart.toml",
+]
+
+[include.optional]
+files = ["noctalia.toml"]

@@ -1,0 +1,9 @@
+[layout]
+mode = "dwindle"
+gap = 0
+
+[layout.dwindle]
+preserve_split = true
+
+[layout.master]
+new_becomes_master = true

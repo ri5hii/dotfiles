@@ -1,4 +1,7 @@
 {
+  "session": {
+    "trust_all_worktrees": false
+  },
   "cli_default_open_behavior": "new_window",
   "project_panel": {
     "dock": "left"
@@ -14,16 +17,41 @@
   },
 
   "agent_servers": {
-    "opencode": {
-      "default_config_options": {
-        "model": "opencode/deepseek-v4-flash-free",
-        "mode": "plan"
-      },
+    "github-copilot-cli": {
       "type": "registry"
+    },
+    "opencode": {
+      "type": "custom",
+      "command": "/home/root-0/.opencode/bin/opencode",
+      "args": [
+        "acp"
+      ],
+      "env": {},
+      "default_config_options": {
+        "model": "opencode/big-pickle",
+        "mode": "plan"
+      }
     }
   },
 
-  "vim_mode": false,
+  "language_models": {
+    "llama.cpp": {
+      "api_url": "http://127.0.0.1:11434",
+      "auto_discover": false,
+      "available_models": [
+        {
+          "name": "qwen3-8b",
+          "display_name": "qwen3-8b (llama.cpp)",
+          "max_tokens": 32768,
+          "supports_tools": true,
+          "supports_images": false,
+          "supports_thinking": true
+        }
+      ]
+    }
+  },
+
+  "vim_mode": true,
 
   "show_edit_predictions": false,
 
@@ -42,8 +70,8 @@
     "dock": "right",
 
     "default_model": {
-      "provider": "ollama",
-      "model": "qwen3:8b",
+      "provider": "llama.cpp",
+      "model": "qwen3-8b",
       "enable_thinking": true
     },
 
