@@ -25,5 +25,6 @@
 
 !createLink.sh
 
+!.gitignore
 !.gitattributes
 
